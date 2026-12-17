@@ -1,0 +1,57 @@
+:root {
+  --onyx: #121619;
+  --pine: #2d4739;
+  --sea: #09814a;
+  --sage: #bcb382;
+  --fawn: #e5c687;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-mono: "Chivo Mono", ui-monospace, "Courier New", monospace;
+
+  --stage-size: min(74dvh, 92vw, 560px);
+  --border-w: 2px;
+  --shadow-hard: 4px 4px 0 var(--onyx);
+  --shadow-sm: 3px 3px 0 var(--onyx);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--onyx);
+  color: var(--fawn);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
